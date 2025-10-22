@@ -1,0 +1,2 @@
+# WealthEase
+Aplikasi Money Management
